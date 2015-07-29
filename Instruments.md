@@ -12,15 +12,15 @@ Methods:
 * `_read` - asdf
 * `_write` - asdf
 
-# Attributes
+## Attributes
 
-## `_instructions`
+### `_instructions`
 
-## `_parameters`
+### `_parameters`
 
-# Methods
+## Methods
 
-## `_read`
+### `_read`
 
 Returns:
 `str` - 
@@ -28,4 +28,4 @@ Returns:
 Raises:
 `InstrumentError` - 
 
-## `_write`
+### `_write`
