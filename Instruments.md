@@ -14,18 +14,17 @@ Methods:
 
 ## Attributes
 
-### `_instructions`
+**`_instructions`**
 
-### `_parameters`
+**`_parameters`**
 
 ## Methods
 
-### `_read`
-
-Returns:
+#### `_read`
+###### Returns:
 `str` - 
 
-Raises:
+###### Raises:
 `InstrumentError` - 
 
-### `_write`
+##### `_write`
